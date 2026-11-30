@@ -1,492 +1,566 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vidhnita Enterprises · International Trade Finance Facilitation</title>
-<meta name="description" content="Vidhnita Enterprises, Jaipur. Facilitation of Letters of Credit (LC), Standby Letters of Credit (SBLC) and Bank Guarantees (BG) through third-party banks and authorised providers.">
-<meta name="theme-color" content="#07142e">
-<meta property="og:title" content="Vidhnita Enterprises · Your Global Partner in Trade Finance Facilitation">
-<meta property="og:description" content="LC, SBLC and Bank Guarantee facilitation for international business. Connect. Grow. Trade Globally.">
-<meta property="og:image" content="assets/hero.jpg">
+<title>Vidhnita Enterprises · Trade finance facilitation, Jaipur</title>
+<meta name="description" content="Vidhnita Enterprises helps Indian businesses arrange Letters of Credit, Standby Letters of Credit and Bank Guarantees through banks and authorised providers. Jaipur, Rajasthan.">
+<meta name="theme-color" content="#f3eee4">
+<meta property="og:title" content="Vidhnita Enterprises · Trade finance facilitation, Jaipur">
+<meta property="og:description" content="Letters of Credit, SBLCs and Bank Guarantees, arranged through banks and authorised providers.">
+<meta property="og:image" content="assets/port-light.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Schibsted+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function(){try{var t=localStorage.getItem('vd-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+</script>
 <style>
 :root{
-  --ink:#050d1f;--navy:#07142e;--navy-2:#0b1f45;--navy-3:#123064;
-  --gold:#c9a45c;--gold-2:#e6c987;--gold-3:#8f6f32;
-  --ivory:#f5efe2;--mist:rgba(245,239,226,.68);--line:rgba(201,164,92,.22);
-  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,sans-serif;
-  --ease:cubic-bezier(.2,.7,.1,1);
+  --paper:#f3eee4;--paper-2:#ebe4d6;--card:#faf7f1;
+  --ink:#16213a;--ink-2:#3c465c;--muted:#6f7586;
+  --brass:#9a7434;--brass-soft:#c7a46a;--rose:#c0674d;
+  --hair:rgba(22,33,58,.14);--hair-2:rgba(22,33,58,.07);
+  --flap:#1b2640;--flap-ink:#f3eee4;
+  --dot:rgba(22,33,58,.55);--dot-back:rgba(22,33,58,.08);
+  --serif:'Fraunces',Georgia,serif;--sans:'Schibsted Grotesk',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+  --e:cubic-bezier(.22,.8,.18,1);
+}
+[data-theme=dark]{
+  --paper:#0d1322;--paper-2:#121a2d;--card:#141d32;
+  --ink:#ece5d6;--ink-2:#c4bfb3;--muted:#8b90a0;
+  --brass:#d2ae6c;--brass-soft:#a8874c;--rose:#e08b70;
+  --hair:rgba(236,229,214,.16);--hair-2:rgba(236,229,214,.07);
+  --flap:#ece5d6;--flap-ink:#0d1322;
+  --dot:rgba(236,229,214,.6);--dot-back:rgba(236,229,214,.07);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .6s var(--e),color .6s var(--e)}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-::selection{background:var(--gold);color:var(--ink)}
-.wrap{width:min(1240px,90vw);margin:0 auto}
-.eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:600;display:inline-flex;align-items:center;gap:.9rem}
-.eyebrow::before{content:"";width:38px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
-h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.05}
-h2{font-size:clamp(2.4rem,5vw,4.2rem)}
-h2 em,h1 em{font-style:italic;color:var(--gold-2)}
-.gold-text{background:linear-gradient(100deg,var(--gold-3),var(--gold-2) 40%,#fff3d1 50%,var(--gold-2) 60%,var(--gold-3));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:sheen 7s linear infinite}
-@keyframes sheen{to{background-position:200% center}}
-.btn{display:inline-flex;align-items:center;gap:.7rem;padding:1.05rem 1.9rem;border-radius:999px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;transition:all .5s var(--ease);cursor:pointer;border:0}
-.btn-gold{background:linear-gradient(135deg,var(--gold-2),var(--gold) 55%,var(--gold-3));color:var(--ink);box-shadow:0 10px 40px -10px rgba(201,164,92,.55)}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 18px 50px -10px rgba(201,164,92,.75)}
-.btn-ghost{border:1px solid var(--line);color:var(--ivory);background:rgba(255,255,255,.02);backdrop-filter:blur(8px)}
-.btn-ghost:hover{border-color:var(--gold);color:var(--gold-2)}
-.btn svg{width:16px;height:16px}
+::selection{background:var(--brass);color:var(--paper)}
+.w{width:min(1280px,91vw);margin:0 auto}
+.serif{font-family:var(--serif);font-variation-settings:"SOFT" 40,"opsz" 120}
+.label{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.label b{color:var(--brass);font-weight:500}
 
-/* loader */
-.loader{position:fixed;inset:0;background:var(--ink);z-index:100;display:grid;place-items:center;transition:opacity .9s var(--ease),visibility .9s}
-.loader.done{opacity:0;visibility:hidden}
-.loader svg{width:90px;height:90px}
-.loader .ring{stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.4s var(--ease) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
+/* progress */
+.progress{position:fixed;top:0;left:0;height:2px;background:var(--brass);width:0;z-index:60}
+
+/* top strip */
+.strip{border-bottom:1px solid var(--hair);font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;color:var(--muted)}
+.strip .w{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0}
+.strip .live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--rose);margin-right:.5rem;vertical-align:middle;animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.25}}
 
 /* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:all .6s var(--ease)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:1.5rem 0;transition:padding .6s var(--ease)}
-nav.scrolled{background:rgba(5,13,31,.78);backdrop-filter:blur(18px) saturate(140%);border-bottom:1px solid var(--line)}
-nav.scrolled .wrap{padding:.95rem 0}
-.brand{display:flex;align-items:center;gap:.85rem}
-.brand svg{width:44px;height:44px}
-.brand b{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:600;letter-spacing:.12em;line-height:1}
-.brand small{display:block;font-size:.58rem;letter-spacing:.34em;color:var(--gold);margin-top:.3rem}
-.links{display:flex;gap:2.4rem;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
-.links a{position:relative;color:var(--mist);transition:color .4s}
-.links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--gold);transition:width .5s var(--ease)}
-.links a:hover{color:var(--ivory)}.links a:hover::after{width:100%}
-.nav-cta{padding:.75rem 1.4rem;font-size:.72rem}
-.burger{display:none;background:none;border:0;color:var(--ivory);width:40px;height:40px;cursor:pointer}
-.burger span{display:block;height:1px;background:currentColor;margin:7px 6px;transition:.4s}
+header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .4s,background .6s}
+header.nav.stuck{border-color:var(--hair)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0}
+.logo{display:flex;align-items:baseline;gap:.6rem}
+.logo .mk{font-family:var(--serif);font-size:1.75rem;font-weight:500;letter-spacing:-.02em;font-variation-settings:"SOFT" 60,"opsz" 144}
+.logo .mk i{color:var(--brass);font-style:normal}
+.logo small{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.menu{display:flex;gap:2.1rem;font-size:.92rem;color:var(--ink-2)}
+.menu a{position:relative}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--e)}
+.menu a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-r{display:flex;align-items:center;gap:.8rem}
+.toggle{width:58px;height:30px;border-radius:30px;border:1px solid var(--hair);background:var(--card);position:relative;cursor:pointer;color:var(--ink)}
+.toggle span{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:var(--ink);transition:transform .6s var(--e);display:grid;place-items:center}
+.toggle span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--paper);transform:translate(3px,-3px);transition:transform .6s var(--e)}
+[data-theme=dark] .toggle span{transform:translateX(28px)}
+[data-theme=dark] .toggle span::after{transform:translate(0,0) scale(.4)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-size:.92rem;font-weight:500;padding:.8rem 1.3rem;border-radius:2px;border:1px solid var(--ink);transition:background .4s var(--e),color .4s var(--e),transform .3s;cursor:pointer;background:none;color:var(--ink);font-family:var(--sans)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--brass);border-color:var(--brass);color:var(--paper)}
+.btn svg{width:15px;height:15px;transition:transform .4s var(--e)}
+.btn:hover svg{transform:translateX(3px)}
+.burger{display:none;background:none;border:0;cursor:pointer;color:var(--ink);font-family:var(--mono);font-size:.75rem;letter-spacing:.1em}
 
 /* hero */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
-.hero-bg{position:absolute;inset:-6% 0 0 0;z-index:-2;background:url(assets/hero.jpg) center right/cover no-repeat;transform:scale(1.08);animation:kb 22s ease-out forwards}
-@keyframes kb{to{transform:scale(1)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,13,31,.97) 0%,rgba(5,13,31,.82) 38%,rgba(5,13,31,.25) 70%,rgba(5,13,31,.4)),linear-gradient(0deg,var(--ink) 0%,transparent 30%)}
-.hero-inner{padding:9rem 0 6rem;max-width:760px}
-.hero h1{font-size:clamp(3rem,7.4vw,6.6rem);margin:1.6rem 0 1.8rem}
-.hero h1 .line{display:block;overflow:hidden}
-.hero h1 .line span{display:inline-block;transform:translateY(110%);animation:rise 1.3s var(--ease) forwards}
-.hero h1 .line:nth-child(2) span{animation-delay:.15s}.hero h1 .line:nth-child(3) span{animation-delay:.3s}
-@keyframes rise{to{transform:none}}
-.hero p.lede{font-size:clamp(1.02rem,1.4vw,1.18rem);color:var(--mist);max-width:560px;font-weight:300}
-.hero .actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.6rem}
-.fade{opacity:0;transform:translateY(24px);animation:fadeup 1.2s var(--ease) forwards}
-@keyframes fadeup{to{opacity:1;transform:none}}
-.d1{animation-delay:.55s}.d2{animation-delay:.75s}.d3{animation-delay:.95s}
-.hero-meta{position:absolute;bottom:2.4rem;left:0;right:0}
-.hero-meta .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mist)}
-.scroll-cue{display:flex;align-items:center;gap:.8rem}
-.scroll-cue i{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);position:relative;overflow:hidden}
-.scroll-cue i::after{content:"";position:absolute;top:-50%;left:0;width:1px;height:50%;background:var(--gold-2);animation:drip 2.2s infinite}
-@keyframes drip{to{top:100%}}
+.hero{padding:4.5rem 0 3rem;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:3rem;align-items:center}
+h1{font-family:var(--serif);font-weight:350;font-size:clamp(2.7rem,6vw,5.6rem);line-height:1.02;letter-spacing:-.035em;font-variation-settings:"SOFT" 30,"opsz" 144;margin:1.6rem 0 2rem}
+h1 em{font-style:italic;font-weight:300;color:var(--brass)}
+h1 .ch{display:inline-block;opacity:0;transform:translateY(.45em) rotate(4deg);filter:blur(6px);animation:ch 1s var(--e) forwards}
+h1 .wd{display:inline-block;white-space:nowrap}
+@keyframes ch{to{opacity:1;transform:none;filter:none}}
+.hero p.lede{font-size:1.12rem;color:var(--ink-2);max-width:34rem}
+.hero .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2.2rem}
+.in-up{opacity:0;transform:translateY(16px);animation:up 1s var(--e) forwards}
+@keyframes up{to{opacity:1;transform:none}}
 
-/* marquee */
-.marquee{border-block:1px solid var(--line);background:linear-gradient(90deg,var(--navy),var(--navy-2),var(--navy));overflow:hidden;padding:1.4rem 0}
-.marquee-track{display:flex;gap:3.5rem;width:max-content;animation:slide 38s linear infinite;font-family:var(--serif);font-size:1.6rem;font-style:italic;color:var(--mist);white-space:nowrap}
-.marquee-track span::after{content:"✦";font-style:normal;color:var(--gold);margin-left:3.5rem;font-size:.9rem;vertical-align:middle}
-@keyframes slide{to{transform:translateX(-50%)}}
+/* split flap */
+.board{margin-top:3rem;border-top:1px solid var(--hair);padding-top:1.4rem}
+.board .label{margin-bottom:.8rem;display:block}
+.flaps{display:flex;flex-wrap:wrap;gap:3px}
+.flap{position:relative;width:1.55em;height:2.1em;background:var(--flap);color:var(--flap-ink);font-family:var(--mono);font-weight:500;font-size:clamp(1rem,1.9vw,1.45rem);display:grid;place-items:center;border-radius:3px;overflow:hidden;transition:background .6s}
+.flap::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.35)}
+.flap.sp{background:color-mix(in srgb,var(--flap) 82%,var(--paper))}
+.flap.tick{animation:tick .08s linear}
+@keyframes tick{50%{transform:scaleY(.72)}}
 
+/* globe */
+.globe-wrap{position:relative;aspect-ratio:1/1;width:100%;max-width:560px;justify-self:end}
+#globe{width:100%;height:100%;display:block}
+.globe-cap{position:absolute;left:0;bottom:0;font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.05em}
+.globe-cap b{color:var(--rose);font-weight:500}
+
+/* sections */
 section{position:relative}
-.pad{padding:clamp(6rem,12vw,10rem) 0}
+.sec{padding:clamp(5rem,10vw,8.5rem) 0}
+.sec-head{display:grid;grid-template-columns:220px 1fr;gap:2rem;border-top:1px solid var(--ink);padding-top:1.2rem;margin-bottom:3.5rem}
+h2{font-family:var(--serif);font-weight:350;font-size:clamp(2rem,4.2vw,3.6rem);line-height:1.06;letter-spacing:-.03em;font-variation-settings:"SOFT" 30,"opsz" 144}
+h2 em{font-style:italic;color:var(--brass);font-weight:300}
 
-/* intro */
-.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(3rem,7vw,7rem);align-items:center}
-.intro h2{margin:1.4rem 0 2rem}
-.intro p{color:var(--mist);font-weight:300;font-size:1.06rem;margin-bottom:1.2rem}
-.intro-img{position:relative}
-.intro-img .frame{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/5}
-.intro-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s var(--ease)}
-.intro-img.in img{transform:scale(1)}
-.intro-img::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--line);border-radius:4px;z-index:-1}
-.badge{position:absolute;left:-2.2rem;bottom:2.4rem;background:rgba(7,20,46,.9);backdrop-filter:blur(14px);border:1px solid var(--line);padding:1.4rem 1.6rem;border-radius:4px;max-width:250px}
-.badge b{font-family:var(--serif);font-size:1.5rem;font-weight:500;color:var(--gold-2);display:block;line-height:1.1}
-.badge small{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
-.motto{display:flex;gap:1.6rem;margin-top:2.4rem;font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
-.motto span+span::before{content:"•";margin-right:1.6rem;color:var(--gold-3)}
+/* word fill */
+.fill{font-family:var(--serif);font-size:clamp(1.6rem,3.3vw,2.75rem);line-height:1.28;letter-spacing:-.02em;font-weight:350;font-variation-settings:"SOFT" 50,"opsz" 96;max-width:60rem}
+.fill span{color:var(--hair);transition:color .35s}
+.fill span.on{color:var(--ink)}
+.fill span.hl.on{color:var(--brass);font-style:italic}
+.about-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:4rem;border-top:1px solid var(--hair);padding-top:1.6rem}
+.about-foot div{font-size:.95rem;color:var(--ink-2)}
+.about-foot strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;color:var(--ink);margin-bottom:.3rem;font-variation-settings:"opsz" 48}
 
-/* instruments */
-.instruments{background:radial-gradient(1200px 600px at 80% 0%,rgba(18,48,100,.55),transparent 60%),var(--navy)}
-.head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:4.5rem;flex-wrap:wrap}
-.head p{max-width:420px;color:var(--mist);font-weight:300}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
-.card{position:relative;padding:3rem 2.4rem 2.6rem;border:1px solid var(--line);border-radius:6px;background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,0) 60%);overflow:hidden;transition:transform .7s var(--ease),border-color .7s}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(201,164,92,.16),transparent 45%);opacity:0;transition:opacity .5s}
-.card:hover{transform:translateY(-8px);border-color:rgba(201,164,92,.55)}
-.card:hover::before{opacity:1}
-.card .abbr{font-family:var(--serif);font-size:5.2rem;line-height:.9;font-weight:500}
-.card h3{font-size:1.9rem;margin:1.6rem 0 1rem}
-.card p{color:var(--mist);font-weight:300;font-size:.97rem}
-.card ul{list-style:none;margin-top:1.6rem;border-top:1px solid var(--line);padding-top:1.4rem}
-.card li{font-size:.88rem;padding:.35rem 0 .35rem 1.6rem;position:relative;color:var(--ivory)}
-.card li::before{content:"";position:absolute;left:0;top:.95rem;width:9px;height:1px;background:var(--gold)}
-.card .num{position:absolute;top:2.2rem;right:2.2rem;font-size:.7rem;letter-spacing:.3em;color:var(--gold)}
+/* image band with clipped text */
+.band{position:relative;height:min(78vh,720px);overflow:hidden;display:flex;align-items:flex-end}
+.band .img{position:absolute;inset:-12% 0;background:url(assets/port-light.jpg) center/cover;will-change:transform}
+[data-theme=dark] .band .img{filter:brightness(.62) saturate(.8) hue-rotate(-8deg)}
+.band .shade{position:absolute;inset:0;background:linear-gradient(0deg,var(--paper) 0%,transparent 45%)}
+.band .big{position:relative;padding-bottom:2.4rem}
+.big-type{font-family:var(--serif);font-weight:600;font-size:clamp(3.4rem,12.5vw,12rem);line-height:.86;letter-spacing:-.05em;font-variation-settings:"SOFT" 100,"opsz" 144;color:var(--ink);mix-blend-mode:normal}
+.big-type .out{color:transparent;-webkit-text-stroke:1.2px var(--ink);font-style:italic;font-weight:300}
+.band .meta{display:flex;justify-content:space-between;margin-top:1rem;font-family:var(--mono);font-size:.72rem;color:var(--ink-2)}
 
-/* services */
-.services{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(3rem,7vw,7rem)}
-.services h2{margin-top:1.4rem;position:sticky;top:8rem}
-.svc{display:grid;grid-template-columns:auto 1fr auto;gap:2rem;align-items:start;padding:2.4rem 0;border-bottom:1px solid var(--line);transition:padding .6s var(--ease)}
-.svc:first-child{border-top:1px solid var(--line)}
-.svc:hover{padding-left:1rem}
-.svc .n{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold)}
-.svc h3{font-size:1.85rem;margin-bottom:.5rem}
-.svc p{color:var(--mist);font-weight:300;font-size:.97rem;max-width:520px}
-.svc .arr{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);transition:all .6s var(--ease)}
-.svc:hover .arr{background:var(--gold);color:var(--ink);transform:rotate(-45deg)}
-.svc .arr svg{width:16px}
+/* instruments index */
+.idx{border-top:1px solid var(--ink)}
+.row{border-bottom:1px solid var(--hair);cursor:pointer}
+.row-h{display:grid;grid-template-columns:90px 1fr 1fr 40px;gap:1.5rem;align-items:center;padding:1.7rem 0;transition:padding .5s var(--e)}
+.row:hover .row-h{padding-left:.8rem}
+.row-h .code{font-family:var(--mono);font-size:.85rem;color:var(--brass)}
+.row-h h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.6vw,2.2rem);letter-spacing:-.02em;font-variation-settings:"opsz" 96}
+.row-h .short{color:var(--muted);font-size:.95rem}
+.row-h .pm{width:28px;height:28px;border:1px solid var(--hair);border-radius:50%;position:relative;justify-self:end;transition:transform .5s var(--e),background .4s}
+.row-h .pm::before,.row-h .pm::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1px;background:var(--ink);transform:translate(-50%,-50%)}
+.row-h .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .5s var(--e)}
+.row.open .pm{transform:rotate(180deg);background:var(--ink)}
+.row.open .pm::before,.row.open .pm::after{background:var(--paper)}
+.row.open .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.row-b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--e)}
+.row.open .row-b{grid-template-rows:1fr}
+.row-b>div{overflow:hidden}
+.row-b .inner{display:grid;grid-template-columns:90px 1fr 1fr 40px;gap:1.5rem;padding:0 0 2.2rem}
+.row-b .inner>div:nth-child(2){grid-column:2}
+.row-b h4{font-family:var(--mono);font-weight:500;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.row-b p{color:var(--ink-2);max-width:30rem}
 
-/* process */
-.process{background:linear-gradient(180deg,var(--ink),var(--navy) 100%)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:4rem}
-.steps::before{content:"";position:absolute;top:28px;left:28px;right:28px;height:1px;background:linear-gradient(90deg,var(--gold),var(--line))}
-.step{padding-right:2rem;position:relative}
-.step .dot{width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:var(--ink);display:grid;place-items:center;font-family:var(--serif);font-size:1.3rem;color:var(--gold-2);margin-bottom:2rem;position:relative}
-.step h3{font-size:1.5rem;margin-bottom:.7rem}
-.step p{color:var(--mist);font-weight:300;font-size:.93rem}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.step{padding:1.6rem 1.6rem 0 0;position:relative}
+.step+.step{padding-left:1.6rem;border-left:1px solid var(--hair)}
+.step .n{font-family:var(--serif);font-size:4.2rem;font-weight:300;line-height:1;color:var(--brass);font-variation-settings:"SOFT" 100,"opsz" 144;font-style:italic}
+.step h3{font-family:var(--serif);font-weight:400;font-size:1.4rem;margin:1.1rem 0 .5rem;font-variation-settings:"opsz" 48}
+.step p{font-size:.95rem;color:var(--ink-2)}
 
-/* pillars */
-.pillars{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.pillar{padding:3rem 2.2rem;border-right:1px solid var(--line);transition:background .6s}
-.pillar:last-child{border-right:0}
-.pillar:hover{background:rgba(201,164,92,.05)}
-.pillar svg{width:38px;height:38px;color:var(--gold);margin-bottom:2rem;stroke-width:1.2}
-.pillar h3{font-size:1.55rem;margin-bottom:.6rem}
-.pillar p{font-size:.9rem;color:var(--mist);font-weight:300}
-
-/* quote */
-.quote{position:relative;padding:clamp(7rem,14vw,11rem) 0;text-align:center;overflow:hidden;background:radial-gradient(800px 400px at 50% 50%,rgba(201,164,92,.12),transparent 70%),var(--navy)}
-.quote blockquote{font-family:var(--serif);font-size:clamp(2rem,4.6vw,3.9rem);font-weight:400;line-height:1.15;max-width:980px;margin:0 auto}
-.quote cite{display:block;margin-top:2.2rem;font-style:normal;font-size:.75rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
-.globe{position:absolute;width:900px;height:900px;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.12;pointer-events:none;animation:spin 120s linear infinite}
-@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+/* honesty */
+.honest{background:var(--paper-2);transition:background .6s}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--ink)}
+.cols>div{padding:2rem 2.2rem 2.4rem 0}
+.cols>div+div{padding-left:2.2rem;border-left:1px solid var(--hair)}
+.cols h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;margin-bottom:1.2rem;font-variation-settings:"opsz" 72}
+.cols ul{list-style:none}
+.cols li{padding:.85rem 0;border-bottom:1px solid var(--hair-2);display:flex;gap:1rem;color:var(--ink-2)}
+.cols li::before{font-family:var(--mono);font-size:.8rem;color:var(--brass);padding-top:.15rem}
+.cols .yes li::before{content:"+"}
+.cols .no li::before{content:"−";color:var(--rose)}
+.note{margin-top:2.6rem;font-family:var(--serif);font-style:italic;font-size:1.25rem;max-width:44rem;color:var(--ink);font-variation-settings:"opsz" 48}
+.note span{font-family:var(--mono);font-style:normal;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--rose);display:block;margin-bottom:.4rem}
 
 /* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,6rem)}
-.contact h2{margin:1.4rem 0 1.6rem}
-.contact .sub{color:var(--mist);font-weight:300;margin-bottom:2.6rem;max-width:460px}
-.info{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.info a,.info div{display:flex;gap:1.2rem;align-items:center;padding:1.4rem 1.6rem;background:var(--ink);transition:background .5s}
-.info a:hover{background:var(--navy-2)}
-.info svg{width:22px;height:22px;color:var(--gold);flex-shrink:0}
-.info small{display:block;font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.info span{font-size:1rem;word-break:break-word}
-form{background:linear-gradient(160deg,var(--navy-2),var(--navy));border:1px solid var(--line);border-radius:6px;padding:clamp(2rem,4vw,3.2rem)}
-form h3{font-size:2rem;margin-bottom:.4rem}
-form>p{color:var(--mist);font-size:.9rem;font-weight:300;margin-bottom:2rem}
-.field{margin-bottom:1.5rem}
-.field label{display:block;font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
-.field input,.field select,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ivory);font:inherit;font-size:1rem;padding:.6rem 0;outline:none;transition:border-color .4s;border-radius:0}
-.field select option{background:var(--navy);color:var(--ivory)}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
-.field textarea{resize:vertical;min-height:90px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
-form .btn{width:100%;justify-content:center;margin-top:.6rem}
-.form-note{font-size:.76rem;color:var(--mist);margin-top:1rem;text-align:center}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem}
+.mail{display:inline-block;font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.8rem);letter-spacing:-.02em;font-weight:350;position:relative;margin:1.4rem 0 2rem;word-break:break-all;font-variation-settings:"opsz" 96}
+.mail::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--brass);transform-origin:left;transition:transform .6s var(--e)}
+.mail:hover::after{transform:scaleX(0);transform-origin:right}
+.lines{border-top:1px solid var(--hair)}
+.lines a,.lines div{display:grid;grid-template-columns:140px 1fr;padding:.95rem 0;border-bottom:1px solid var(--hair);font-size:.98rem;transition:padding .4s var(--e)}
+.lines a:hover{padding-left:.5rem;color:var(--brass)}
+.lines span:first-child{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:.2rem}
+form{background:var(--card);border:1px solid var(--hair);padding:2.2rem;transition:background .6s}
+form h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;margin-bottom:.3rem}
+form>p{font-size:.9rem;color:var(--muted);margin-bottom:1.6rem}
+.f{margin-bottom:1.2rem}
+.f label{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:.3rem}
+.f input,.f select,.f textarea{width:100%;border:0;border-bottom:1px solid var(--hair);background:transparent;color:var(--ink);font:inherit;padding:.5rem 0;outline:none;border-radius:0;transition:border-color .3s}
+.f select option{background:var(--card);color:var(--ink)}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--brass)}
+.f textarea{min-height:84px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+form .btn{width:100%;justify-content:center;margin-top:.4rem}
 
-/* footer */
-footer{border-top:1px solid var(--line);padding:4.5rem 0 2.5rem;background:var(--ink)}
-.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem;margin-bottom:3.5rem}
-.foot p{color:var(--mist);font-size:.9rem;font-weight:300;max-width:360px;margin-top:1.4rem}
-.foot h4{font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:1.2rem}
-.foot ul{list-style:none}.foot li{padding:.3rem 0;font-size:.92rem;color:var(--mist)}
-.foot li a:hover{color:var(--gold-2)}
-.socials{display:flex;gap:.8rem;margin-top:1.6rem}
-.socials a{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);transition:all .5s var(--ease)}
-.socials a:hover{background:var(--gold);color:var(--ink);border-color:var(--gold)}
-.socials svg{width:17px;height:17px}
-.disclaimer{border-top:1px solid var(--line);padding-top:2rem;font-size:.76rem;color:rgba(245,239,226,.5);line-height:1.8}
-.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:1.4rem;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(245,239,226,.45)}
+footer{border-top:1px solid var(--ink);padding:3rem 0 2rem}
+.ft{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem}
+.ft p{color:var(--muted);font-size:.92rem;max-width:22rem;margin-top:.8rem}
+.ft h5{font-family:var(--mono);font-weight:500;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
+.ft ul{list-style:none}.ft li{font-size:.92rem;padding:.2rem 0}
+.ft li a:hover{color:var(--brass)}
+.legal{margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid var(--hair);font-size:.78rem;color:var(--muted);line-height:1.7}
+.legal .bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:1rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.05em}
 
-/* whatsapp float */
-.wa{position:fixed;right:1.6rem;bottom:1.6rem;z-index:40;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--gold-2),var(--gold));color:var(--ink);display:grid;place-items:center;box-shadow:0 12px 36px -8px rgba(201,164,92,.7);transition:transform .5s var(--ease)}
-.wa:hover{transform:scale(1.08)}
-.wa svg{width:26px;height:26px}
-.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--gold);animation:pulse 2.6s infinite}
-@keyframes pulse{to{transform:scale(1.6);opacity:0}}
+.wa{position:fixed;right:1.4rem;bottom:1.4rem;z-index:40;display:flex;align-items:center;gap:.55rem;background:var(--ink);color:var(--paper);padding:.75rem 1.1rem .75rem .9rem;border-radius:40px;font-size:.85rem;font-weight:500;box-shadow:0 10px 30px -12px rgba(0,0,0,.45);transition:transform .4s var(--e),background .6s,color .6s}
+.wa:hover{transform:translateY(-3px)}
+.wa svg{width:18px;height:18px}
 
-/* reveal */
-.reveal{opacity:0;transform:translateY(40px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
-.reveal.in{opacity:1;transform:none}
-.reveal.d-1{transition-delay:.12s}.reveal.d-2{transition-delay:.24s}.reveal.d-3{transition-delay:.36s}
-
-/* grain */
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1.1s var(--e),transform 1.1s var(--e)}
+.rv.on{opacity:1;transform:none}
 
 @media (max-width:980px){
-  .links,.nav-cta{display:none}
+  .menu{display:none}
   .burger{display:block}
-  nav.open .links{display:flex;position:fixed;inset:0;top:0;flex-direction:column;justify-content:center;align-items:center;gap:2.2rem;background:rgba(5,13,31,.98);font-size:1rem;z-index:-1}
-  nav.open .burger span:first-child{transform:translateY(4px) rotate(45deg)}
-  nav.open .burger span:last-child{transform:translateY(-4px) rotate(-45deg)}
-  .intro,.services,.contact{grid-template-columns:1fr}
-  .services h2{position:static}
-  .cards{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr;row-gap:3rem}
-  .steps::before{display:none}
-  .pillars{grid-template-columns:1fr 1fr}
-  .pillar:nth-child(2){border-right:0}
-  .pillar:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .foot{grid-template-columns:1fr}
-  .badge{left:1rem}
-  .hero::before{background:linear-gradient(180deg,rgba(5,13,31,.75),rgba(5,13,31,.9) 60%,var(--ink))}
-  .hero-bg{background-position:70% center}
+  header.nav.open .menu{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:1.4rem 4.5vw 2rem;gap:1.1rem;border-bottom:1px solid var(--hair);font-size:1.2rem}
+  .nav-r .btn{display:none}
+  .hero-grid,.contact-grid{grid-template-columns:1fr}
+  .globe-wrap{justify-self:center;max-width:440px}
+  .sec-head{grid-template-columns:1fr;gap:.6rem}
+  .about-foot{grid-template-columns:1fr}
+  .row-h{grid-template-columns:56px 1fr 30px}
+  .row-h .short{display:none}
+  .row-b .inner{grid-template-columns:1fr;padding-left:calc(56px + 1.5rem)}
+  .row-b .inner>div:nth-child(2){grid-column:auto}
+  .steps{grid-template-columns:1fr 1fr;row-gap:2.4rem}
+  .step:nth-child(3){padding-left:0;border-left:0}
+  .cols{grid-template-columns:1fr}
+  .cols>div+div{padding-left:0;border-left:0;border-top:1px solid var(--hair)}
+  .ft{grid-template-columns:1fr}
 }
 @media (max-width:560px){
-  .steps,.pillars{grid-template-columns:1fr}
-  .pillar{border-right:0;border-bottom:1px solid var(--line)}
-  .pillar:last-child{border-bottom:0}
-  .row2{grid-template-columns:1fr}
-  .svc{grid-template-columns:auto 1fr}
-  .svc .arr{display:none}
-  .hero-meta .wrap>span{display:none}
-  .motto{flex-wrap:wrap;gap:.8rem}
+  body{font-size:16px}
+  .strip .hide-s{display:none}
+  .steps{grid-template-columns:1fr}
+  .step+.step{padding-left:0;border-left:0}
+  .two{grid-template-columns:1fr}
+  .row-b .inner{padding-left:0}
+  .lines a,.lines div{grid-template-columns:1fr;gap:.2rem}
+  .wa span{display:none}.wa{padding:.85rem}
+  form{padding:1.5rem}
+  .flap{width:calc((91vw - 45px)/16);height:2em;font-size:.9rem}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.fade{opacity:1;transform:none}.hero h1 .line span{transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.in-up,h1 .ch{opacity:1;transform:none;filter:none}}
 </style>
 </head>
 <body>
+<div class="progress" id="prog"></div>
 
-<div class="loader" id="loader" aria-hidden="true">
-  <svg viewBox="0 0 100 100"><circle class="ring" cx="50" cy="50" r="46" fill="none" stroke="#c9a45c" stroke-width="1"/><text x="50" y="60" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="30" fill="#e6c987" letter-spacing="2">VE</text></svg>
-</div>
+<div class="strip"><div class="w">
+  <span class="live">Jaipur <span id="clock">--:--</span> IST</span>
+  <span class="hide-s">LC · SBLC · Bank Guarantee facilitation</span>
+  <span>+91 83068 69415</span>
+</div></div>
 
-<nav id="nav">
-  <div class="wrap">
-    <a href="#top" class="brand" aria-label="Vidhnita Enterprises home">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dca4"/><stop offset=".55" stop-color="#c9a45c"/><stop offset="1" stop-color="#8f6f32"/></linearGradient></defs>
-        <circle cx="32" cy="32" r="30" fill="none" stroke="url(#g)" stroke-width="1.2"/>
-        <path d="M14 18 L26 46 L36 22" fill="none" stroke="url(#g)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M50 18 H36 M33 32 H48 M30 46 H50" fill="none" stroke="url(#g)" stroke-width="3.2" stroke-linecap="round"/>
-      </svg>
-      <span><b>VIDHNITA</b><small>ENTERPRISES</small></span>
-    </a>
-    <div class="links">
-      <a href="#about">About</a><a href="#instruments">Instruments</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a>
-    </div>
-    <a href="#contact" class="btn btn-gold nav-cta">Enquire</a>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+<header class="nav" id="nav"><div class="w">
+  <a href="#top" class="logo" aria-label="Vidhnita Enterprises"><span class="mk">Vidhnita<i>.</i></span><small>Enterprises</small></a>
+  <nav class="menu" id="menu">
+    <a href="#about">About</a><a href="#instruments">Instruments</a><a href="#process">Process</a><a href="#straight">Straight talk</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-r">
+    <button class="toggle" id="theme" aria-label="Switch light or dark theme" title="Light / dark"><span></span></button>
+    <a href="#contact" class="btn solid">Start a conversation</a>
+    <button class="burger" id="burger">Menu</button>
   </div>
-</nav>
+</div></header>
 
-<header class="hero" id="top">
-  <div class="hero-bg"></div>
-  <div class="wrap">
-    <div class="hero-inner">
-      <span class="eyebrow fade">Your Global Partner in Trade Finance Facilitation</span>
-      <h1>
-        <span class="line"><span>International</span></span>
-        <span class="line"><span><em class="gold-text">Trade Finance</em></span></span>
-        <span class="line"><span>Facilitation.</span></span>
-      </h1>
-      <p class="lede fade d1">Looking for LC, SBLC or Bank Guarantee support for your international business? We connect you with third-party banks and authorised providers for seamless trade finance solutions.</p>
-      <div class="actions fade d2">
-        <a href="#contact" class="btn btn-gold">Begin a Consultation <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="https://wa.me/918306869415?text=Hello%20Vidhnita%20Enterprises%2C%20I%27d%20like%20to%20discuss%20trade%20finance%20support." target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp Us</a>
+<main id="top">
+<section class="hero"><div class="w hero-grid">
+  <div>
+    <span class="label in-up" style="animation-delay:.1s"><b>Trade finance facilitation</b> · Jaipur, Rajasthan</span>
+    <h1 id="h1" data-text="Bank-backed |confidence| for businesses that trade across borders."></h1>
+    <p class="lede in-up" style="animation-delay:1.1s">When an overseas buyer or supplier asks for a Letter of Credit, an SBLC or a Bank Guarantee, we help you work out what the deal needs, get the paperwork right, and reach banks and authorised providers who can issue it.</p>
+    <div class="ctas in-up" style="animation-delay:1.3s">
+      <a class="btn solid" href="https://wa.me/918306869415?text=Hello%20Vidhnita%2C%20I%27d%20like%20to%20discuss%20a%20trade%20finance%20requirement." target="_blank" rel="noopener">Message us on WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn" href="#instruments">See what we arrange</a>
+    </div>
+    <div class="board in-up" style="animation-delay:1.5s">
+      <span class="label">Now arranging <b>→</b></span>
+      <div class="flaps" id="flaps" aria-live="polite"></div>
+    </div>
+  </div>
+  <div class="globe-wrap in-up" style="animation-delay:.6s">
+    <canvas id="globe" aria-label="Animated globe with trade routes from Jaipur"></canvas>
+    <div class="globe-cap"><b>●</b> Jaipur, 26.91° N 75.79° E</div>
+  </div>
+</div></section>
+
+<section class="sec" id="about"><div class="w">
+  <div class="sec-head"><span class="label"><b>01</b> About</span><span class="label">Who we are</span></div>
+  <p class="fill" id="fill">Most cross-border deals don't stall on price. They stall on |trust.| A buyer wants a bank's word before paying. A supplier won't ship without one. Vidhnita works in that gap. We sit with you, figure out which instrument the deal actually needs, and |walk it through to the bank.|</p>
+  <div class="about-foot">
+    <div class="rv"><strong>Based in Jaipur</strong>Working with importers, exporters and project businesses across India.</div>
+    <div class="rv"><strong>One point of contact</strong>From the first call to the day the instrument is issued.</div>
+    <div class="rv"><strong>Plain answers</strong>We explain what each instrument means for you before anything is signed.</div>
+  </div>
+</div></section>
+
+<section class="band" aria-hidden="true">
+  <div class="img" id="bandImg"></div>
+  <div class="shade"></div>
+  <div class="big w">
+    <div class="big-type">Pink City <span class="out">to</span><br>every port.</div>
+    <div class="meta"><span>Innovate · Deliver · Excel</span><span>Connect. Grow. Trade globally.</span></div>
+  </div>
+</section>
+
+<section class="sec" id="instruments"><div class="w">
+  <div class="sec-head"><span class="label"><b>02</b> Instruments</span><h2 class="rv">What we help you <em>arrange.</em></h2></div>
+  <div class="idx">
+    <div class="row open rv">
+      <div class="row-h"><span class="code">LC</span><h3>Letter of Credit</h3><span class="short">Payment security on imports and exports</span><span class="pm"></span></div>
+      <div class="row-b"><div><div class="inner"><span></span>
+        <div><h4>In plain words</h4><p>Your bank promises to pay the seller once the shipping documents match exactly what was agreed. The seller gets certainty, you pay only against proof.</p></div>
+        <div><h4>Usually asked for when</h4><p>You're importing from a new supplier, or an overseas buyer wants to pay you through their bank.</p></div>
+      </div></div></div>
+    </div>
+    <div class="row rv">
+      <div class="row-h"><span class="code">SBLC</span><h3>Standby Letter of Credit</h3><span class="short">A bank's backup promise on a contract</span><span class="pm"></span></div>
+      <div class="row-b"><div><div class="inner"><span></span>
+        <div><h4>In plain words</h4><p>A standby assurance from a bank that pays out only if an agreed obligation isn't met. If everything goes to plan, it's never drawn.</p></div>
+        <div><h4>Usually asked for when</h4><p>A counterparty wants comfort on a larger contract, on credit terms, or on performance over time.</p></div>
+      </div></div></div>
+    </div>
+    <div class="row rv">
+      <div class="row-h"><span class="code">BG</span><h3>Bank Guarantee</h3><span class="short">For tenders, advances and performance</span><span class="pm"></span></div>
+      <div class="row-b"><div><div class="inner"><span></span>
+        <div><h4>In plain words</h4><p>A bank's undertaking to cover a commitment on your behalf, for a fixed amount and a fixed period.</p></div>
+        <div><h4>Usually asked for when</h4><p>You're bidding on a tender, receiving an advance payment, or promising to deliver on a project.</p></div>
+      </div></div></div>
+    </div>
+    <div class="row rv">
+      <div class="row-h"><span class="code">+</span><h3>Documentation &amp; coordination</h3><span class="short">The work around the instrument</span><span class="pm"></span></div>
+      <div class="row-b"><div><div class="inner"><span></span>
+        <div><h4>What we do</h4><p>We list what the bank will ask for, review your drafts, and keep the conversation between you, your counterparty and the provider moving.</p></div>
+        <div><h4>Why it matters</h4><p>Most delays in trade finance come from small gaps in paperwork. Catching them early saves weeks.</p></div>
+      </div></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="process" style="padding-top:0"><div class="w">
+  <div class="sec-head"><span class="label"><b>03</b> Process</span><h2 class="rv">Four steps, <em>no guesswork.</em></h2></div>
+  <div class="steps">
+    <div class="step rv"><div class="n">i</div><h3>First conversation</h3><p>Tell us about the deal: who's on the other side, the value, the timeline, and what they've asked for.</p></div>
+    <div class="step rv"><div class="n">ii</div><h3>Paperwork</h3><p>We give you a clear list of what's needed and help you get it right the first time.</p></div>
+    <div class="step rv"><div class="n">iii</div><h3>Introduction</h3><p>We connect you with banks or authorised providers suited to your transaction and coordinate with them.</p></div>
+    <div class="step rv"><div class="n">iv</div><h3>Through to issue</h3><p>We stay with you until the instrument is issued, and we're here when the next deal comes along.</p></div>
+  </div>
+</div></section>
+
+<section class="sec honest" id="straight"><div class="w">
+  <div class="sec-head"><span class="label"><b>04</b> Straight talk</span><h2 class="rv">What we are, and <em>what we're not.</em></h2></div>
+  <div class="cols">
+    <div class="yes rv"><h3>We are</h3><ul>
+      <li>A trade finance facilitation firm in Jaipur</li>
+      <li>Your coordinator between you, your counterparty and the bank</li>
+      <li>Hands-on help with documentation and process</li>
+      <li>Around for the long run, not one transaction</li>
+    </ul></div>
+    <div class="no rv"><h3>We're not</h3><ul>
+      <li>A bank, NBFC or financial institution</li>
+      <li>The issuer of any LC, SBLC or guarantee</li>
+      <li>Able to promise approval. That's always the bank's decision</li>
+      <li>In the business of upfront "guaranteed instrument" offers</li>
+    </ul></div>
+  </div>
+  <p class="note rv"><span>A word of caution</span>If anyone promises you an SBLC or guarantee before a bank has reviewed your case, walk away. Real instruments come from real due diligence.</p>
+</div></section>
+
+<section class="sec" id="contact"><div class="w">
+  <div class="sec-head"><span class="label"><b>05</b> Contact</span><h2 class="rv">Tell us about <em>your deal.</em></h2></div>
+  <div class="contact-grid">
+    <div class="rv">
+      <span class="label">Write to us</span><br>
+      <a class="mail" href="mailto:vidhnitaenterprises@gmail.com">vidhnitaenterprises@gmail.com</a>
+      <div class="lines">
+        <a href="https://wa.me/918306869415" target="_blank" rel="noopener"><span>Call / WhatsApp</span><span>+91 83068 69415</span></a>
+        <div><span>Office</span><span>Jaipur, Rajasthan, India</span></div>
+        <a href="https://www.instagram.com/vidhnita.official" target="_blank" rel="noopener"><span>Instagram</span><span>@vidhnita.official</span></a>
+        <a href="https://t.me/vidhnitaenterprises" target="_blank" rel="noopener"><span>Telegram</span><span>@vidhnitaenterprises</span></a>
+        <a href="https://www.facebook.com/search/top?q=Vidhnita%20Enterprises" target="_blank" rel="noopener"><span>Facebook</span><span>Vidhnita Enterprises</span></a>
       </div>
     </div>
-  </div>
-  <div class="hero-meta fade d3">
-    <div class="wrap">
-      <div class="scroll-cue"><i></i>Scroll</div>
-      <span>Connect · Grow · Trade Globally</span>
-      <span>Jaipur, Rajasthan · India</span>
-    </div>
-  </div>
-</header>
-
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Letter of Credit</span><span>Standby Letter of Credit</span><span>Bank Guarantee</span><span>Trade Finance Coordination</span><span>Documentation Support</span><span>Global Trade Solutions</span>
-    <span>Letter of Credit</span><span>Standby Letter of Credit</span><span>Bank Guarantee</span><span>Trade Finance Coordination</span><span>Documentation Support</span><span>Global Trade Solutions</span>
-  </div>
-</div>
-
-<section class="pad" id="about">
-  <div class="wrap intro">
-    <div>
-      <span class="eyebrow reveal">About Vidhnita</span>
-      <h2 class="reveal d-1">Where ambition meets the <em>world's banks.</em></h2>
-      <p class="reveal d-2">Vidhnita Enterprises is a Jaipur-based trade finance facilitation firm. We work alongside importers, exporters and growing enterprises who need credible banking instruments to close international deals with confidence.</p>
-      <p class="reveal d-2">We don't replace your bank. We coordinate the conversation, prepare the paperwork and connect you with third-party banks and authorised providers, so your transaction moves forward with clarity at every step.</p>
-      <div class="motto reveal d-3"><span>Innovate</span><span>Deliver</span><span>Excel</span></div>
-    </div>
-    <div class="intro-img reveal" id="introImg">
-      <div class="frame"><img src="assets/documents.jpg" alt="Trade documents and a fountain pen on a navy leather desk" loading="lazy"></div>
-      <div class="badge"><b>Long-term partnerships</b><small>Built one transaction at a time</small></div>
-    </div>
-  </div>
-</section>
-
-<section class="pad instruments" id="instruments">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="eyebrow reveal">Instruments</span><h2 class="reveal d-1">Three instruments.<br><em>One trusted partner.</em></h2></div>
-      <p class="reveal d-2">The banking instruments that make cross-border trade possible, arranged through banks and authorised providers that suit your transaction.</p>
-    </div>
-    <div class="cards">
-      <article class="card reveal">
-        <span class="num">01</span>
-        <div class="abbr gold-text">LC</div>
-        <h3>Letter of Credit</h3>
-        <p>A bank's commitment to pay your supplier once agreed documents are presented, giving both sides of a trade the assurance to proceed.</p>
-        <ul><li>Import and export transactions</li><li>Document-backed payment security</li><li>Coordination with issuing banks</li></ul>
-      </article>
-      <article class="card reveal d-1">
-        <span class="num">02</span>
-        <div class="abbr gold-text">SBLC</div>
-        <h3>Standby Letter of Credit</h3>
-        <p>A standby assurance from a bank that steps in only if a contractual obligation isn't met, strengthening your credibility with counterparties.</p>
-        <ul><li>Performance and payment backing</li><li>Supports larger commercial contracts</li><li>Connection to authorised providers</li></ul>
-      </article>
-      <article class="card reveal d-2">
-        <span class="num">03</span>
-        <div class="abbr gold-text">BG</div>
-        <h3>Bank Guarantee</h3>
-        <p>A bank's undertaking to honour a financial commitment on your behalf, opening doors to tenders, projects and new partnerships.</p>
-        <ul><li>Performance and advance-payment guarantees</li><li>Bid and tender support</li><li>End-to-end documentation guidance</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="pad" id="services">
-  <div class="wrap services">
-    <div><span class="eyebrow reveal">Our Services</span><h2 class="reveal d-1">Everything your deal needs, <em>handled with care.</em></h2></div>
-    <div>
-      <div class="svc reveal"><span class="n">i.</span><div><h3>Trade Finance Coordination</h3><p>We understand your transaction, identify the right instrument and coordinate with banks and providers from first enquiry to issuance.</p></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-      <div class="svc reveal"><span class="n">ii.</span><div><h3>Banking &amp; Documentation Support</h3><p>Clear, complete and compliant paperwork, prepared and reviewed so your application moves without avoidable delays.</p></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-      <div class="svc reveal"><span class="n">iii.</span><div><h3>International Business Facilitation</h3><p>Guidance for businesses entering new markets, from structuring payment terms to working with overseas counterparties.</p></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-      <div class="svc reveal"><span class="n">iv.</span><div><h3>Global Trade Solutions</h3><p>A single point of contact for the instruments, introductions and support that keep your global trade moving.</p></div><span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
-    </div>
-  </div>
-</section>
-
-<section class="pad process" id="process">
-  <div class="wrap">
-    <span class="eyebrow reveal">How We Work</span>
-    <h2 class="reveal d-1">A considered path, <em>from enquiry to issuance.</em></h2>
-    <div class="steps">
-      <div class="step reveal"><div class="dot">1</div><h3>Consultation</h3><p>We listen to your transaction, counterparty and timelines, and recommend the instrument that fits.</p></div>
-      <div class="step reveal d-1"><div class="dot">2</div><h3>Documentation</h3><p>We help you assemble and review the documents banks and providers will ask for.</p></div>
-      <div class="step reveal d-2"><div class="dot">3</div><h3>Connection</h3><p>We introduce you to suitable third-party banks and authorised providers and coordinate the process.</p></div>
-      <div class="step reveal d-3"><div class="dot">4</div><h3>Ongoing Support</h3><p>We stay with you through issuance and beyond, ready for the next deal.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="pad">
-  <div class="wrap">
-    <div class="head"><div><span class="eyebrow reveal">Why Vidhnita</span><h2 class="reveal d-1">Built on <em>trust.</em></h2></div></div>
-    <div class="pillars reveal">
-      <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M8 12l2.5 2.5L16 9"/><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/></svg><h3>Trusted Network</h3><p>Connections with third-party banks and authorised providers.</p></div>
-      <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><h3>Global Reach</h3><p>Support for cross-border trade, wherever your counterparties are.</p></div>
-      <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3>Professional Support</h3><p>Clear guidance and careful documentation at every stage.</p></div>
-      <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><h3>Long-Term Partnership</h3><p>Relationships that grow with your business, deal after deal.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="quote">
-  <svg class="globe" viewBox="0 0 200 200" fill="none" stroke="#c9a45c" stroke-width=".3"><circle cx="100" cy="100" r="98"/><ellipse cx="100" cy="100" rx="98" ry="40"/><ellipse cx="100" cy="100" rx="98" ry="75"/><ellipse cx="100" cy="100" rx="40" ry="98"/><ellipse cx="100" cy="100" rx="75" ry="98"/><path d="M2 100h196M100 2v196"/></svg>
-  <div class="wrap">
-    <blockquote class="reveal">“Let's build <em class="gold-text">long-term business relationships</em> worldwide.”</blockquote>
-    <cite class="reveal d-1">Vidhnita Enterprises</cite>
-  </div>
-</section>
-
-<section class="pad" id="contact">
-  <div class="wrap contact">
-    <div>
-      <span class="eyebrow reveal">Contact</span>
-      <h2 class="reveal d-1">Let's discuss <em>your next deal.</em></h2>
-      <p class="sub reveal d-2">Share a few details and we'll get back to you. For the fastest response, message us on WhatsApp.</p>
-      <div class="info reveal d-2">
-        <a href="https://wa.me/918306869415" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg><div style="padding:0;background:none;display:block"><small>Call / WhatsApp</small><span>+91 83068 69415</span></div></a>
-        <a href="mailto:vidhnitaenterprises@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div style="padding:0;background:none;display:block"><small>Email</small><span>vidhnitaenterprises@gmail.com</span></div></a>
-        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div style="padding:0;background:none;display:block"><small>Office</small><span>Jaipur, Rajasthan, India</span></div></div>
-      </div>
-    </div>
-    <form id="enquiry" class="reveal d-1" novalidate>
-      <h3>Request a Consultation</h3>
-      <p>Your enquiry opens as a WhatsApp message, ready to send.</p>
-      <div class="row2">
-        <div class="field"><label for="name">Full name</label><input id="name" required autocomplete="name"></div>
-        <div class="field"><label for="company">Company</label><input id="company" autocomplete="organization"></div>
-      </div>
-      <div class="row2">
-        <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div>
-        <div class="field"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel"></div>
-      </div>
-      <div class="field"><label for="instrument">Instrument of interest</label>
-        <select id="instrument"><option>Letter of Credit (LC)</option><option>Standby Letter of Credit (SBLC)</option><option>Bank Guarantee (BG)</option><option>Documentation Support</option><option>Not sure yet</option></select>
-      </div>
-      <div class="field"><label for="msg">About your transaction</label><textarea id="msg" placeholder="Counterparty country, approximate value, timeline…"></textarea></div>
-      <button class="btn btn-gold" type="submit">Send via WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <p class="form-note">Prefer email? Write to vidhnitaenterprises@gmail.com</p>
+    <form id="enq" class="rv" novalidate>
+      <h3>Quick enquiry</h3>
+      <p>This opens WhatsApp with your details filled in. Nothing is stored on this site.</p>
+      <div class="two"><div class="f"><label for="n">Your name</label><input id="n" autocomplete="name"></div><div class="f"><label for="c">Company</label><input id="c" autocomplete="organization"></div></div>
+      <div class="two"><div class="f"><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div><div class="f"><label for="p">Phone</label><input id="p" type="tel" autocomplete="tel"></div></div>
+      <div class="f"><label for="i">Looking for</label><select id="i"><option>Letter of Credit (LC)</option><option>Standby Letter of Credit (SBLC)</option><option>Bank Guarantee (BG)</option><option>Documentation help</option><option>Not sure yet</option></select></div>
+      <div class="f"><label for="m">About the deal</label><textarea id="m" placeholder="Counterparty country, rough value, timeline"></textarea></div>
+      <button class="btn solid" type="submit">Continue on WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </form>
   </div>
-</section>
+</div></section>
+</main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a href="#top" class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="url(#g)" stroke-width="1.2"/><path d="M14 18 L26 46 L36 22" fill="none" stroke="url(#g)" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 18 H36 M33 32 H48 M30 46 H50" fill="none" stroke="url(#g)" stroke-width="3.2" stroke-linecap="round"/></svg><span><b>VIDHNITA</b><small>ENTERPRISES</small></span></a>
-        <p>Your global partner in trade finance facilitation. Innovate · Deliver · Excel.</p>
-        <div class="socials">
-          <a href="https://www.instagram.com/vidhnita.official" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
-          <a href="https://www.facebook.com/search/top?q=Vidhnita%20Enterprises" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l.5-4H14V8.6c0-.4.3-.6.6-.6z"/></svg></a>
-          <a href="https://t.me/vidhnitaenterprises" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.3L2.9 11.5c-1.3.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6zM9.2 14.1l9.1-5.7c.4-.3.8-.1.5.2l-7.6 6.9-.3 3.3-1.7-4.7z"/></svg></a>
-        </div>
-      </div>
-      <div><h4>Instruments</h4><ul><li><a href="#instruments">Letter of Credit (LC)</a></li><li><a href="#instruments">Standby Letter of Credit (SBLC)</a></li><li><a href="#instruments">Bank Guarantee (BG)</a></li></ul></div>
-      <div><h4>Reach Us</h4><ul><li><a href="https://wa.me/918306869415" target="_blank" rel="noopener">+91 83068 69415</a></li><li><a href="mailto:vidhnitaenterprises@gmail.com">vidhnitaenterprises@gmail.com</a></li><li>Jaipur, Rajasthan, India</li><li><a href="https://www.instagram.com/vidhnita.official" target="_blank" rel="noopener">@vidhnita.official</a></li></ul></div>
-    </div>
-    <p class="disclaimer">Vidhnita Enterprises is a facilitation and consultancy firm. We are not a bank, NBFC or financial institution and do not issue Letters of Credit, Standby Letters of Credit or Bank Guarantees ourselves. All instruments are issued solely by third-party banks and authorised providers, subject to their own due diligence, KYC, approval and terms. Nothing on this site is an offer of credit or a guarantee of approval.</p>
-    <div class="copy"><span>© <span id="yr"></span> Vidhnita Enterprises</span><span>Connect · Grow · Trade Globally</span></div>
+<footer><div class="w">
+  <div class="ft">
+    <div><a href="#top" class="logo"><span class="mk">Vidhnita<i>.</i></span><small>Enterprises</small></a><p>Trade finance facilitation from Jaipur. Innovate · Deliver · Excel.</p></div>
+    <div><h5>Instruments</h5><ul><li><a href="#instruments">Letter of Credit</a></li><li><a href="#instruments">Standby Letter of Credit</a></li><li><a href="#instruments">Bank Guarantee</a></li></ul></div>
+    <div><h5>Reach us</h5><ul><li><a href="https://wa.me/918306869415" target="_blank" rel="noopener">+91 83068 69415</a></li><li><a href="mailto:vidhnitaenterprises@gmail.com">vidhnitaenterprises@gmail.com</a></li><li><a href="https://www.instagram.com/vidhnita.official" target="_blank" rel="noopener">Instagram</a> · <a href="https://t.me/vidhnitaenterprises" target="_blank" rel="noopener">Telegram</a></li></ul></div>
   </div>
-</footer>
+  <div class="legal">Vidhnita Enterprises is a facilitation and consultancy firm. We are not a bank, NBFC or financial institution and do not issue Letters of Credit, Standby Letters of Credit or Bank Guarantees. All instruments are issued solely by third-party banks and authorised providers, subject to their own due diligence, KYC, approval and terms. Nothing on this site is an offer of credit or a promise of approval.
+    <div class="bot"><span>© <span id="yr"></span> Vidhnita Enterprises, Jaipur</span><span>Connect. Grow. Trade globally.</span></div>
+  </div>
+</div></footer>
 
-<a class="wa" href="https://wa.me/918306869415" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg></a>
+<a class="wa" href="https://wa.me/918306869415" target="_blank" rel="noopener" aria-label="WhatsApp Vidhnita"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/></svg><span>WhatsApp</span></a>
 
 <script>
 (function(){
-  var loader=document.getElementById('loader');
-  window.addEventListener('load',function(){setTimeout(function(){loader.classList.add('done')},900)});
-  setTimeout(function(){loader.classList.add('done')},3000);
-  document.getElementById('yr').textContent=new Date().getFullYear();
-  var nav=document.getElementById('nav');
-  var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>40)};
-  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
-  document.getElementById('burger').addEventListener('click',function(){nav.classList.toggle('open')});
-  nav.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-  document.querySelectorAll('.card').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})});
-  var bg=document.querySelector('.hero-bg');
-  window.addEventListener('scroll',function(){var y=window.scrollY;if(y<window.innerHeight){bg.style.translate='0 '+(y*0.25)+'px'}},{passive:true});
-  document.getElementById('enquiry').addEventListener('submit',function(e){
-    e.preventDefault();
-    var v=function(id){return document.getElementById(id).value.trim()};
-    if(!v('name')){document.getElementById('name').focus();return}
-    var t='Hello Vidhnita Enterprises,%0A%0A'+
-      encodeURIComponent('Name: '+v('name'))+'%0A'+
-      (v('company')?encodeURIComponent('Company: '+v('company'))+'%0A':'')+
-      (v('email')?encodeURIComponent('Email: '+v('email'))+'%0A':'')+
-      (v('phone')?encodeURIComponent('Phone: '+v('phone'))+'%0A':'')+
-      encodeURIComponent('Interested in: '+v('instrument'))+'%0A'+
-      (v('msg')?'%0A'+encodeURIComponent(v('msg')):'');
-    window.open('https://wa.me/918306869415?text='+t,'_blank','noopener');
+var root=document.documentElement,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* theme */
+document.getElementById('theme').addEventListener('click',function(){
+  var t=root.getAttribute('data-theme')==='dark'?'light':'dark';
+  root.setAttribute('data-theme',t);try{localStorage.setItem('vd-theme',t)}catch(e){}
+  document.querySelector('meta[name=theme-color]').content=t==='dark'?'#0d1322':'#f3eee4';
+});
+
+/* clock */
+function clk(){var d=new Date(Date.now()+(330+new Date().getTimezoneOffset())*60000);
+  document.getElementById('clock').textContent=String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+':'+String(d.getSeconds()).padStart(2,'0')}
+clk();setInterval(clk,1000);
+
+/* nav */
+var nav=document.getElementById('nav'),prog=document.getElementById('prog');
+document.getElementById('burger').addEventListener('click',function(){nav.classList.toggle('open')});
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
+
+/* headline: per-character entrance */
+var h1=document.getElementById('h1'),txt=h1.dataset.text,html='',k=0;
+txt.split('|').forEach(function(part,pi){
+  var it=pi%2===1;
+  part.split(' ').forEach(function(w,wi,arr){
+    if(!w){if(wi<arr.length-1)html+=' ';return}
+    var s='';for(var i=0;i<w.length;i++){s+='<span class="ch" style="animation-delay:'+(0.25+k*0.022).toFixed(3)+'s">'+w[i]+'</span>';k++}
+    html+=(it?'<em class="wd">':'<span class="wd">')+s+(it?'</em>':'</span>');
+    if(wi<arr.length-1)html+=' ';
   });
+});
+h1.innerHTML=html;h1.setAttribute('aria-label',txt.replace(/\|/g,''));
+
+/* split-flap board */
+var words=['LETTER OF CREDIT','STANDBY LC','BANK GUARANTEE','DOCUMENTATION'],N=16,
+    chars=' ABCDEFGHIJKLMNOPQRSTUVWXYZ',flapBox=document.getElementById('flaps'),cells=[];
+for(var i=0;i<N;i++){var d=document.createElement('div');d.className='flap sp';d.textContent=' ';flapBox.appendChild(d);cells.push(d)}
+var wi=0;
+function show(word){
+  var target=(word+' '.repeat(N)).slice(0,N);
+  cells.forEach(function(cell,idx){
+    var goal=target[idx],cur=cell.textContent||' ';
+    if(reduce){cell.textContent=goal;cell.classList.toggle('sp',goal===' ');return}
+    var steps=4+Math.floor(Math.random()*6)+idx%4,n=0;
+    (function flip(){
+      setTimeout(function(){
+        n++;var c=n>=steps?goal:chars[Math.floor(Math.random()*chars.length)];
+        cell.textContent=c;cell.classList.remove('tick');void cell.offsetWidth;cell.classList.add('tick');
+        cell.classList.toggle('sp',c===' ');
+        if(n<steps)flip();
+      },55+idx*6);
+    })();
+  });
+}
+setTimeout(function(){show(words[0]);setInterval(function(){wi=(wi+1)%words.length;show(words[wi])},3600)},1700);
+
+/* word fill on scroll */
+var fill=document.getElementById('fill'),parts=fill.innerHTML.split('|'),fh='';
+parts.forEach(function(p,pi){p.trim().split(/\s+/).forEach(function(w){if(w)fh+='<span'+(pi%2?' class="hl"':'')+'>'+w+'</span> '})});
+fill.innerHTML=fh;var fw=[].slice.call(fill.querySelectorAll('span'));
+
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=((i%4)*0.08)+'s';io.observe(el)});
+
+/* accordion */
+document.querySelectorAll('.row').forEach(function(r){r.querySelector('.row-h').addEventListener('click',function(){
+  var was=r.classList.contains('open');document.querySelectorAll('.row').forEach(function(x){x.classList.remove('open')});if(!was)r.classList.add('open');
+})});
+
+/* scroll-driven */
+var band=document.getElementById('bandImg');
+function onScroll(){
+  var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  prog.style.width=(h>0?y/h*100:0)+'%';nav.classList.toggle('stuck',y>40);
+  var r=fill.getBoundingClientRect(),p=(innerHeight*0.85-r.top)/(r.height+innerHeight*0.35);
+  p=Math.max(0,Math.min(1,p));var lim=Math.round(p*fw.length);
+  fw.forEach(function(s,i){s.classList.toggle('on',i<lim)});
+  var br=band.parentNode.getBoundingClientRect();
+  if(br.bottom>0&&br.top<innerHeight){band.style.transform='translateY('+((br.top/innerHeight)*-60)+'px)'}
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* form */
+document.getElementById('enq').addEventListener('submit',function(ev){
+  ev.preventDefault();var v=function(id){return document.getElementById(id).value.trim()};
+  if(!v('n')){document.getElementById('n').focus();return}
+  var lines=['Hello Vidhnita,','','Name: '+v('n')];
+  if(v('c'))lines.push('Company: '+v('c'));if(v('e'))lines.push('Email: '+v('e'));if(v('p'))lines.push('Phone: '+v('p'));
+  lines.push('Looking for: '+v('i'));if(v('m'))lines.push('','About the deal: '+v('m'));
+  window.open('https://wa.me/918306869415?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+});
+
+/* globe */
+var MASK='00000000000000000000000000000000000000000000000000000000000000000001fe0ff800000000000000000000000fe3fffc00d00000180000000000192fc7fff80000002003800000000018bec07ff800000201fff4100003c003cbf83fe0000c0037ffffff8087ffffffae3f80007fcff7ffffffff03ffffffbc1c0600effffffffffffe07fffff8300c0003dfffffffffff5c0083fff83a000022cfffffffffe0400000fffe3f0000209fffffffff80c000007fffbf80005ffffffffffff08000001ffffc00001ffffffffffff00000001ffffc00001ffd7fffffffd00000001ffff800005df87fffffff900000001fffe000007073fffffff6000000001fffe000007097fffffffa200000000fffc000003e00fffffff0c000000007ff8000007f98fffffff90000000001f0800000fffef7fffff80000000000f0000001fffff8fffff0000000000060400001ffff7f1fdfc0000000000072080001ffff3e0f1e8000000000001e000003ffffbc0e1f08000000000003000003fffff00607000000000000011d0001fffff80601000000000000003f0000fffff80000040000000000003fe00043fff00008300000000000003fe00001ffe00006e00000000000007ff80001ffc00002688000000000007ffe0000ff800002007000000000007fff0000ff800000c03800000000003fff0000ff800000000000000000001ffe0000ffc80000019000000000000ffe0000ff98000007d8000000000007fe0000ff1000000ff8000000000007fc00007f3000003ffc00000000000ff000007e0000003ffe00000000000ff000007e0000003ffe00000000000fe000003c0000001ffe00000000000fc0000020000000103c00000000001f80000000000000001c02000000001e00000000000000000002000000000c00000000000000000004000000001c000000000000000000080000000018000000000000000000000000000018000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000004000000000f01fffff800000000000e000002efffefffffffc00000102f4f0001fffffffffffffff0001ffffff8001fffffffffffffffe0023fffffc01c3fffffffffffffffc0007fffffff3fffffffffffffffffe0ffdfffffffffffffffffffffffffffffffffffffffffffffffffffffffff',MW=120,MH=60,bits=[];
+for(var q=0;q<MASK.length;q++){var nb=parseInt(MASK[q],16);for(var b=3;b>=0;b--)bits.push((nb>>b)&1)}
+function land(lat,lon){var r=Math.floor((90-lat)/3),c=Math.floor((lon+180)/3);if(r<0||r>=MH)return 0;c=(c%MW+MW)%MW;return bits[r*MW+c]}
+var pts=[],M=5200,ga=Math.PI*(3-Math.sqrt(5));
+for(var j=0;j<M;j++){var yy=1-(j/(M-1))*2,rr=Math.sqrt(1-yy*yy),th=ga*j,lat=Math.asin(yy)*180/Math.PI,lon=(Math.atan2(Math.sin(th)*rr,Math.cos(th)*rr))*180/Math.PI;if(land(lat,lon))pts.push([lat,lon])}
+var home=[26.91,75.79],cities=[['Dubai',25.2,55.27],['Singapore',1.35,103.82],['London',51.5,-0.12],['',51.92,4.48],['Hong Kong',22.32,114.17],['Nairobi',-1.29,36.82],['',50.11,8.68],['Sydney',-33.87,151.2],['New York',40.71,-74.0]];
+var cv=document.getElementById('globe'),ctx=cv.getContext('2d'),W,H,R,dpr;
+function size(){dpr=Math.min(devicePixelRatio||1,2);var b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);R=Math.min(W,H)*0.43}
+size();addEventListener('resize',size);
+function v3(lat,lon){var a=lat*Math.PI/180,o=lon*Math.PI/180;return[Math.cos(a)*Math.cos(o),Math.cos(a)*Math.sin(o),Math.sin(a)]}
+function slerp(a,b,t){var d=Math.acos(Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2]))),s=Math.sin(d);if(s<1e-6)return a;var k1=Math.sin((1-t)*d)/s,k2=Math.sin(t*d)/s;return[a[0]*k1+b[0]*k2,a[1]*k1+b[1]*k2,a[2]*k1+b[2]*k2]}
+var rot=0,tilt=0.42,drag=null,vel=0;
+cv.addEventListener('pointerdown',function(e){drag=e.clientX;cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',function(e){if(drag!==null){vel=(e.clientX-drag)*0.005;rot+=vel;drag=e.clientX}});
+cv.addEventListener('pointerup',function(){drag=null});
+function proj(p){var c=Math.cos(rot),s=Math.sin(rot),x=p[0]*c-p[1]*s,y=p[0]*s+p[1]*c,z=p[2];
+  var ct=Math.cos(tilt),st=Math.sin(tilt),y2=y,z2=z*ct-x*st,x2=x*ct+z*st;
+  return[W/2+y2*R,H/2-z2*R,x2]}
+var homeV=v3(home[0],home[1]),arcs=cities.map(function(c,i){return{v:v3(c[1],c[2]),name:c[0],off:i/cities.length}});
+var dotPts=pts.map(function(p){return v3(p[0],p[1])});
+function col(n){return getComputedStyle(root).getPropertyValue(n).trim()}
+var t0=performance.now();
+rot=-(home[1]-8)*Math.PI/180;
+function frame(now){
+  var t=(now-t0)/1000;
+  if(drag===null){vel*=0.95;rot+=vel+(reduce?0:0.0012)}
+  ctx.clearRect(0,0,W,H);
+  var ink=col('--ink'),dot=col('--dot'),back=col('--dot-back'),brass=col('--brass'),rose=col('--rose'),hair=col('--hair');
+  ctx.beginPath();ctx.arc(W/2,H/2,R,0,Math.PI*2);ctx.strokeStyle=hair;ctx.lineWidth=1;ctx.stroke();
+  for(var i=0;i<dotPts.length;i++){var pp=proj(dotPts[i]);
+    if(pp[2]>0){ctx.fillStyle=dot;ctx.globalAlpha=0.35+0.65*pp[2];ctx.fillRect(pp[0]-0.9,pp[1]-0.9,1.8,1.8)}
+    else{ctx.fillStyle=back;ctx.globalAlpha=1;ctx.fillRect(pp[0]-0.6,pp[1]-0.6,1.2,1.2)}}
+  ctx.globalAlpha=1;
+  arcs.forEach(function(a){
+    var prog=reduce?1:Math.min(1,((t*0.22+a.off)%1.6)/0.9),seg=48,started=false;
+    ctx.beginPath();
+    for(var s=0;s<=seg*prog;s++){var u=s/seg,p=slerp(homeV,a.v,u),lift=1+0.22*Math.sin(Math.PI*u),q=proj([p[0]*lift,p[1]*lift,p[2]*lift]);
+      if(q[2]>-0.15){if(!started){ctx.moveTo(q[0],q[1]);started=true}else ctx.lineTo(q[0],q[1])}else started=false}
+    ctx.strokeStyle=brass;ctx.lineWidth=1.3;ctx.globalAlpha=prog>=1?Math.max(0,1-(((t*0.22+a.off)%1.6)-0.9)/0.7):0.95;ctx.stroke();
+    if(prog<1){var u2=prog,p2=slerp(homeV,a.v,u2),l2=1+0.22*Math.sin(Math.PI*u2),q2=proj([p2[0]*l2,p2[1]*l2,p2[2]*l2]);if(q2[2]>-0.15){ctx.globalAlpha=1;ctx.fillStyle=brass;ctx.beginPath();ctx.arc(q2[0],q2[1],2.6,0,7);ctx.fill()}}
+    var e=proj(a.v);if(e[2]>0){ctx.globalAlpha=0.9;ctx.fillStyle=ink;ctx.beginPath();ctx.arc(e[0],e[1],2,0,7);ctx.fill();if(a.name)
+      ctx.font='500 10px "IBM Plex Mono",monospace';ctx.fillStyle=ink;ctx.globalAlpha=0.55*e[2]+0.2;ctx.fillText(a.name.toUpperCase(),e[0]+6,e[1]+3)}
+  });
+  var h=proj(homeV);ctx.globalAlpha=1;
+  if(h[2]>0){var pulse=(t%2)/2;ctx.strokeStyle=rose;ctx.globalAlpha=1-pulse;ctx.lineWidth=1;ctx.beginPath();ctx.arc(h[0],h[1],4+pulse*16,0,7);ctx.stroke();
+    ctx.globalAlpha=1;ctx.fillStyle=rose;ctx.beginPath();ctx.arc(h[0],h[1],3.6,0,7);ctx.fill();
+    ctx.font='600 11px "IBM Plex Mono",monospace';ctx.fillText('JAIPUR',h[0]+8,h[1]-6)}
+  ctx.globalAlpha=1;
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
 })();
 </script>
 </body>
